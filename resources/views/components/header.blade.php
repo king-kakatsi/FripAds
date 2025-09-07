@@ -102,9 +102,9 @@
                     <a class="md:block self-center md:self-start sm:flex h-6 md:h-10 shadow shadow-pink-600 gap-2 mr-1 lg:mr-5 w-12 md:w-30 text-[12px] md:text-lg text-center  p-1 rounded-lg text-black items-center justify-center "
                         href="{{ route('logout') }}"> Logout </a>
                 @else
-                    <a class="md:block self-center md:self-start hidden sm:flex h-10 shadow shadow-pink-600 gap-2 mr-1 lg:mr-5 w-30 text-center p-1.5 rounded-lg text-black items-center justify-center "
+                    <a class="md:block self-center md:self-start sm:flex h-10 shadow shadow-pink-600 gap-2 mr-1 lg:mr-5 w-30 text-center p-1.5 scale-80 rounded-lg text-black items-center justify-center "
                         href="{{ route('login') }}"> Login </a>
-                    <a class="md:block self-center md:self-start hidden sm:flex h-10 shadow shadow-pink-600 gap-2 mr-1 lg:mr-5 w-30 text-center p-1.5 rounded-lg text-black items-center justify-center "
+                    <a class="md:block self-center md:self-start sm:flex h-10 shadow shadow-pink-600 gap-2 mr-1 lg:mr-5 w-30 text-center p-1.5 scale-80 rounded-lg text-black items-center justify-center "
                         href="{{ route('register') }}"> Register </a>
 
                 @endauth
